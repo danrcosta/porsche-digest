@@ -3,12 +3,13 @@
   "generated_at": "2026-11-01T01:43:21.131943",
   "exchange_rate": 5.4,
   "hero": {
-    "date": "2026-11-25",
+    "date": "2026-12-04",
     "title": "What's the best engine oil for my classic Porsche?",
     "image_url": "https://content-hub.imgix.net/7Jbfc1Bipxe77PnjOVNaTU/894ac12e105ead6a7df681de4aec5f8d/what-20is-20the-20best-20engine-20oil.jpg?w=1920",
     "source": "Porsche Stories",
     "description": "Detail shots of classic Porsche air-cooled engines.",
-    "model": "911 (964/993)"
+    "model": "911 (964/993)",
+    "quote": "What's the best engine oil for my classic Porsche?"
   },
   "articles": [
     {
@@ -20,7 +21,7 @@
       "days_ago": 0
     },
     {
-      "title": "What’s the best engine oil for my classic Porsche?",
+      "title": "What\u2019s the best engine oil for my classic Porsche?",
       "description": "Choosing the right engine oil for your classic Porsche is an important part of its maintenance",
       "url": "https://www.porsche.com/stories/innovation/what-is-the-best-engine-oil/",
       "source": "Porsche Stories",
@@ -37,7 +38,7 @@
     },
     {
       "title": "How to restore a classic Porsche 911",
-      "description": "Why driving a classic 911 every day is important – French content creator, Nicolas Plasmondon, on how he restored his 1987 Porsche 911",
+      "description": "Why driving a classic 911 every day is important \u2013 French content creator, Nicolas Plasmondon, on how he restored his 1987 Porsche 911",
       "url": "https://www.porsche.com/stories/dreams/how-to-restore-a-classic-porsche-911/",
       "source": "Porsche Stories",
       "image": "https://content-hub.imgix.net/6IMxyLGiYiQ1wYuq2QurPH/7ed8ca2863e062eadb76ab0b39699fe2/Man_leaning_on_cream_coloured_1987_Porsche_911_outside_French_stone_built_restaurant_desktop.jpg?w=1308",
@@ -45,7 +46,7 @@
     },
     {
       "title": "How to look after a classic Porsche",
-      "description": "Why it’s important to use Porsche Classic products and technicians to care for a classic Porsche",
+      "description": "Why it\u2019s important to use Porsche Classic products and technicians to care for a classic Porsche",
       "url": "https://www.porsche.com/stories/culture/caring-for-a-classic-porsche-car/",
       "source": "Porsche Stories",
       "image": "https://content-hub.imgix.net/5XULZPo2xgje1z7MXMnYPM/270b38028ff30fec2ec663d61613a534/caring-20for-20a-20classic-20porsche-20car-20originale.jpg?w=1308",
@@ -241,11 +242,11 @@
     ]
   },
   "turbo_s": {
-    "headline": "911 Turbo S (2026) — The Next Generation",
+    "headline": "911 Turbo S (2026) \u2014 The Next Generation",
     "subhead": "Tracing the evolution from 993 Turbo to the latest iteration",
     "highlights": [
       {
-        "title": "Power: 640 hp → 3.0L Twin-Turbo",
+        "title": "Power: 640 hp \u2192 3.0L Twin-Turbo",
         "desc": "Up from the 993 Turbo S's 424 hp. Full hybrid powertrain coming 2026."
       },
       {
@@ -261,8 +262,8 @@
   "community": {
     "driver": {
       "title": "Driver Zone",
-      "subtitle": "Behind the wheel — road trips, track days, daily drives",
-      "icon": "🏁",
+      "subtitle": "Behind the wheel \u2014 road trips, track days, daily drives",
+      "icon": "\ud83c\udfc1",
       "badge_class": "badge-driver",
       "sources": [
         {
@@ -306,14 +307,14 @@
     "collector": {
       "title": "Collector Corner",
       "subtitle": "Auctions, valuations, provenance, concours",
-      "icon": "💎",
+      "icon": "\ud83d\udc8e",
       "badge_class": "badge-collector",
       "sources": [
         {
           "name": "Hagerty Valuation Tools",
           "url": "https://www.hagerty.com/valuation-tools/",
           "type": "valuation",
-          "category": "preço por condição"
+          "category": "pre\u00e7o por condi\u00e7\u00e3o"
         },
         {
           "name": "Porsche Panorama (PCA)",
@@ -322,7 +323,7 @@
           "category": "revista oficial PCA"
         },
         {
-          "name": "Classic.com — 993 Market",
+          "name": "Classic.com \u2014 993 Market",
           "url": "https://www.classic.com/m/porsche/911/993/",
           "type": "valuation",
           "category": "market data ao vivo"
@@ -334,23 +335,23 @@
           "category": "ultra-premium"
         },
         {
-          "name": "RM Sotheby's — Porsche",
+          "name": "RM Sotheby's \u2014 Porsche",
           "url": "https://rmsothebys.com/en/search#makes=Porsche",
           "type": "auction",
-          "category": "alto padrão, Pebble Beach"
+          "category": "alto padr\u00e3o, Pebble Beach"
         },
         {
-          "name": "NADA Guides — Porsche",
+          "name": "NADA Guides \u2014 Porsche",
           "url": "https://www.nada.org/nada/consumer-vehicle-values",
           "type": "valuation",
-          "category": "referência EUA"
+          "category": "refer\u00eancia EUA"
         }
       ]
     },
     "custom": {
       "title": "Custom Shop",
       "subtitle": "Restomods, builds, suspension, parts, OEM+",
-      "icon": "🛠️",
+      "icon": "\ud83d\udee0\ufe0f",
       "badge_class": "badge-custom",
       "sources": [
         {
@@ -363,7 +364,7 @@
           "name": "Rebuild Rescue",
           "url": "https://www.youtube.com/@RebuildRescue",
           "type": "youtube",
-          "category": "restaurações DIY"
+          "category": "restaura\u00e7\u00f5es DIY"
         },
         {
           "name": "Porsche Classic Tequipment",
@@ -381,7 +382,7 @@
           "name": "Porsche Classic (YT)",
           "url": "https://www.youtube.com/@PorscheClassic",
           "type": "youtube",
-          "category": "restaurações oficiais"
+          "category": "restaura\u00e7\u00f5es oficiais"
         },
         {
           "name": "RUF Automobile",
